@@ -1,0 +1,9 @@
+{
+  "id": "msg-008",
+  "channel": "web_form",
+  "from_name": "Lena Fischer",
+  "from_email": "lena@bakehouse.example",
+  "subject": "Can't log in to the admin panel",
+  "body": "Hi, since yesterday I cannot log in to the admin panel of our bakery website. The password reset email never arrives. Not urgent, but I need to update the Christmas menu this week.",
+  "received_at": "2026-12-10T16:25:00+05:30"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "msg-007",
+  "channel": "email",
+  "from_name": "David Okafor",
+  "from_email": "david@pixelcraft.example",
+  "subject": "Partnership: design + development",
+  "body": "Hi, I run PixelCraft, a small UI/UX design studio. We often have clients who need development after the design is done. Would you be open to a referral partnership where we send you development work?",
+  "received_at": "2026-12-09T13:40:00+05:30"
+}

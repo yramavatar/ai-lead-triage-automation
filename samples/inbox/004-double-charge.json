@@ -1,0 +1,9 @@
+{
+  "id": "msg-004",
+  "channel": "email",
+  "from_name": "Anita Desai",
+  "from_email": "accounts@freshbowl.example",
+  "subject": "Charged twice for November invoice",
+  "body": "Hello, our card was charged twice for invoice INV-2291 (November maintenance plan). Could you please refund the extra payment? Our accounts team closes the month on Friday.",
+  "received_at": "2026-12-08T12:45:00+05:30"
+}

@@ -1,0 +1,186 @@
+[
+  {
+    "Message": {
+      "id": "msg-001",
+      "channel": "web_form",
+      "from_name": "Priya Sharma",
+      "from_email": "priya@urbanloom.example",
+      "subject": "Quote for a Shopify store",
+      "body": "Hi, I\u0027m the founder of Urban Loom, a handloom clothing brand. We are looking for a new Shopify store with about 120 products, a size guide and Razorpay payments. Our budget is $3,000 to $4,000 and we want to launch before the Diwali sale, so within 6 weeks. Can you send a proposal? You can call me on \u002B91 98765 43210.",
+      "received_at": "2026-12-08T09:14:00+05:30"
+    },
+    "Result": {
+      "category": "sales_lead",
+      "priority": "high",
+      "contact_name": "Priya Sharma",
+      "contact_email": "priya@urbanloom.example",
+      "company": "Urban Loom",
+      "phone": "\u002B91 98765 43210",
+      "budget": "$3,000 to $4,000",
+      "timeline": "within 6 weeks",
+      "summary": "Hi, I\u0027m the founder of Urban Loom, a handloom clothing brand.",
+      "suggested_reply": "Hi Priya, thanks for getting in touch. We\u0027ve received your message and will get back to you within one business day."
+    }
+  },
+  {
+    "Message": {
+      "id": "msg-002",
+      "channel": "email",
+      "from_name": "Mark Chen",
+      "from_email": "mark@chenlaw.example",
+      "subject": "URGENT: website down",
+      "body": "Our website has been down since this morning and clients can\u0027t reach the contact page. It shows a 502 error. This is urgent, we have a hearing tomorrow and need the booking form working. Please help ASAP.",
+      "received_at": "2026-12-08T10:02:00+05:30"
+    },
+    "Result": {
+      "category": "support_request",
+      "priority": "high",
+      "contact_name": "Mark Chen",
+      "contact_email": "mark@chenlaw.example",
+      "company": "",
+      "phone": "",
+      "budget": "",
+      "timeline": "",
+      "summary": "Our website has been down since this morning and clients can\u0027t reach the contact page.",
+      "suggested_reply": "Hi Mark, thanks for getting in touch. We\u0027ve received your message and will get back to you within one business day."
+    }
+  },
+  {
+    "Message": {
+      "id": "msg-003",
+      "channel": "email",
+      "from_name": "Top SEO Experts",
+      "from_email": "growth@rank-fast.example",
+      "subject": "Get #1 on Google GUARANTEED",
+      "body": "Dear website owner, we guarantee first page SEO ranking in 7 days for only $99. Click here to claim your winner discount. Reply STOP to unsubscribe.",
+      "received_at": "2026-12-08T11:30:00+05:30"
+    },
+    "Result": {
+      "category": "spam",
+      "priority": "low",
+      "contact_name": "Top SEO Experts",
+      "contact_email": "growth@rank-fast.example",
+      "company": "",
+      "phone": "",
+      "budget": "$99",
+      "timeline": "in 7 days",
+      "summary": "Dear website owner, we guarantee first page SEO ranking in 7 days for only $99.",
+      "suggested_reply": ""
+    }
+  },
+  {
+    "Message": {
+      "id": "msg-004",
+      "channel": "email",
+      "from_name": "Anita Desai",
+      "from_email": "accounts@freshbowl.example",
+      "subject": "Charged twice for November invoice",
+      "body": "Hello, our card was charged twice for invoice INV-2291 (November maintenance plan). Could you please refund the extra payment? Our accounts team closes the month on Friday.",
+      "received_at": "2026-12-08T12:45:00+05:30"
+    },
+    "Result": {
+      "category": "billing",
+      "priority": "high",
+      "contact_name": "Anita Desai",
+      "contact_email": "accounts@freshbowl.example",
+      "company": "",
+      "phone": "",
+      "budget": "",
+      "timeline": "",
+      "summary": "Hello, our card was charged twice for invoice INV-2291 (November maintenance plan).",
+      "suggested_reply": "Hi Anita, thanks for getting in touch. We\u0027ve received your message and will get back to you within one business day."
+    }
+  },
+  {
+    "Message": {
+      "id": "msg-005",
+      "channel": "email",
+      "from_name": "Rahul Verma",
+      "from_email": "rahul.verma.dev@example.com",
+      "subject": "Application for frontend internship",
+      "body": "Hi team, I am a final year B.Tech student and would like to apply for a frontend internship. I know React and Tailwind. My resume is attached. Thank you for your time.",
+      "received_at": "2026-12-08T14:20:00+05:30"
+    },
+    "Result": {
+      "category": "job_application",
+      "priority": "low",
+      "contact_name": "Rahul Verma",
+      "contact_email": "rahul.verma.dev@example.com",
+      "company": "",
+      "phone": "",
+      "budget": "",
+      "timeline": "",
+      "summary": "Hi team, I am a final year B.Tech student and would like to apply for a frontend internship.",
+      "suggested_reply": "Hi Rahul, thanks for getting in touch. We\u0027ve received your message and will get back to you within one business day."
+    }
+  },
+  {
+    "Message": {
+      "id": "msg-006",
+      "channel": "web_form",
+      "from_name": "Sofia Martinez",
+      "from_email": "sofia@pawsandclaws.example",
+      "subject": "Booking app for our pet grooming salon",
+      "body": "Hello! We run two pet grooming salons and are interested in a simple booking app where customers can pick a groomer and time slot and get WhatsApp reminders. We haven\u0027t set a budget yet. Could we book a short call next week to talk about pricing?",
+      "received_at": "2026-12-09T08:05:00+05:30"
+    },
+    "Result": {
+      "category": "sales_lead",
+      "priority": "medium",
+      "contact_name": "Sofia Martinez",
+      "contact_email": "sofia@pawsandclaws.example",
+      "company": "",
+      "phone": "",
+      "budget": "",
+      "timeline": "",
+      "summary": "We run two pet grooming salons and are interested in a simple booking app where customers can pick a groomer and time slot and get WhatsApp reminders.",
+      "suggested_reply": "Hi Sofia, thanks for getting in touch. We\u0027ve received your message and will get back to you within one business day."
+    }
+  },
+  {
+    "Message": {
+      "id": "msg-007",
+      "channel": "email",
+      "from_name": "David Okafor",
+      "from_email": "david@pixelcraft.example",
+      "subject": "Partnership: design \u002B development",
+      "body": "Hi, I run PixelCraft, a small UI/UX design studio. We often have clients who need development after the design is done. Would you be open to a referral partnership where we send you development work?",
+      "received_at": "2026-12-09T13:40:00+05:30"
+    },
+    "Result": {
+      "category": "partnership",
+      "priority": "medium",
+      "contact_name": "David Okafor",
+      "contact_email": "david@pixelcraft.example",
+      "company": "",
+      "phone": "",
+      "budget": "",
+      "timeline": "",
+      "summary": "Hi, I run PixelCraft, a small UI/UX design studio.",
+      "suggested_reply": "Hi David, thanks for getting in touch. We\u0027ve received your message and will get back to you within one business day."
+    }
+  },
+  {
+    "Message": {
+      "id": "msg-008",
+      "channel": "web_form",
+      "from_name": "Lena Fischer",
+      "from_email": "lena@bakehouse.example",
+      "subject": "Can\u0027t log in to the admin panel",
+      "body": "Hi, since yesterday I cannot log in to the admin panel of our bakery website. The password reset email never arrives. Not urgent, but I need to update the Christmas menu this week.",
+      "received_at": "2026-12-10T16:25:00+05:30"
+    },
+    "Result": {
+      "category": "support_request",
+      "priority": "medium",
+      "contact_name": "Lena Fischer",
+      "contact_email": "lena@bakehouse.example",
+      "company": "",
+      "phone": "",
+      "budget": "",
+      "timeline": "",
+      "summary": "Hi, since yesterday I cannot log in to the admin panel of our bakery website.",
+      "suggested_reply": "Hi Lena, thanks for getting in touch. We\u0027ve received your message and will get back to you within one business day."
+    }
+  }
+]

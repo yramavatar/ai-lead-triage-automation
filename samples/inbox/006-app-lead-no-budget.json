@@ -1,0 +1,9 @@
+{
+  "id": "msg-006",
+  "channel": "web_form",
+  "from_name": "Sofia Martinez",
+  "from_email": "sofia@pawsandclaws.example",
+  "subject": "Booking app for our pet grooming salon",
+  "body": "Hello! We run two pet grooming salons and are interested in a simple booking app where customers can pick a groomer and time slot and get WhatsApp reminders. We haven't set a budget yet. Could we book a short call next week to talk about pricing?",
+  "received_at": "2026-12-09T08:05:00+05:30"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "msg-001",
+  "channel": "web_form",
+  "from_name": "Priya Sharma",
+  "from_email": "priya@urbanloom.example",
+  "subject": "Quote for a Shopify store",
+  "body": "Hi, I'm the founder of Urban Loom, a handloom clothing brand. We are looking for a new Shopify store with about 120 products, a size guide and Razorpay payments. Our budget is $3,000 to $4,000 and we want to launch before the Diwali sale, so within 6 weeks. Can you send a proposal? You can call me on +91 98765 43210.",
+  "received_at": "2026-12-08T09:14:00+05:30"
+}

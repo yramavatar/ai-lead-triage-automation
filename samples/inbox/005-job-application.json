@@ -1,0 +1,9 @@
+{
+  "id": "msg-005",
+  "channel": "email",
+  "from_name": "Rahul Verma",
+  "from_email": "rahul.verma.dev@example.com",
+  "subject": "Application for frontend internship",
+  "body": "Hi team, I am a final year B.Tech student and would like to apply for a frontend internship. I know React and Tailwind. My resume is attached. Thank you for your time.",
+  "received_at": "2026-12-08T14:20:00+05:30"
+}

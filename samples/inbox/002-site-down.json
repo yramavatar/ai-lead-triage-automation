@@ -1,0 +1,9 @@
+{
+  "id": "msg-002",
+  "channel": "email",
+  "from_name": "Mark Chen",
+  "from_email": "mark@chenlaw.example",
+  "subject": "URGENT: website down",
+  "body": "Our website has been down since this morning and clients can't reach the contact page. It shows a 502 error. This is urgent, we have a hearing tomorrow and need the booking form working. Please help ASAP.",
+  "received_at": "2026-12-08T10:02:00+05:30"
+}
